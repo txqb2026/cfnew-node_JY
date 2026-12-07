@@ -12,8 +12,8 @@ const plainPorts = [80, 8080, 8880, 2052, 2082, 2086, 2095];
 
 // CFnew 面板 2026-12-05 清理后保留的 8 个
 const directDomains = [
-  '104.18.41.99','172.64.151.134','104.18.39.209','no.cf.090227.xyz','www.ox.ac.uk',
-  'www.shopify.com','store.ubi.com','saas.sin.fan','cf.877774.xyz','mfa.gov.ua',
+  'cloudflare.182682.xyz', 'cf.0sm.com', 'cf.090227.xyz', 'cfip.1323123.xyz',
+  'cnamefuckxxs.yuchen.icu', 'cloudflare-ip.mofashi.ltd', 'cdn.tzpro.xyz', 'cf.877771.xyz',
 ];
 
 function envValue(...names) {
